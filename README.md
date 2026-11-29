@@ -4,7 +4,7 @@ A dark, responsive photo gallery with a click-to-enlarge lightbox. Built with HT
 
 ## Live demo
 
-[View the live site](https://YOUR-VERCEL-LINK.vercel.app/)
+[View the live site](https://pixelshow.vercel.app/)
 
 ## Features
 
